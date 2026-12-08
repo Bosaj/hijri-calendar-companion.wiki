@@ -1,5 +1,7 @@
 # Welcome to the Hijri Islamic Calendar Companion & Prayer Times Wiki
 
+**Download page:** <https://bosaj.github.io/hijri-calendar-companion/> (direct download of the latest release, with install steps)
+
 Welcome to the official documentation for **Hijri Islamic Calendar Companion & Prayer Times** (`@Bosaj/hijri-calendar-companion`).
 
 ## Project Overview
